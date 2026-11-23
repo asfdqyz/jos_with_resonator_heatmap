@@ -61,7 +61,7 @@ fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 12))
 # Тепловая карта
 im = ax1.pcolormesh(current_values_up_razmern, freq/(1e9), P_up_transformed, 
                    shading='auto', cmap='viridis')
-fig.colorbar(im, ax=ax1, label='Power (W)')
+fig.colorbar(im, ax=ax1, label='FFT amplitude (arbitrary units)')
 ax1.set_xlabel('Current Bias, μA')
 ax1.set_ylabel('Frequency (GHz)')
 
